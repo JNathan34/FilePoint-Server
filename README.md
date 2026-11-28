@@ -11,8 +11,17 @@
 <p align="center">
   <a href="#configure-an-instance"><strong>Server setup</strong></a> ·
   <a href="#a-look-inside-filepoint">Screenshots</a> ·
-  <a href="https://github.com/JNathan34/FilePoint-Windows-Downloads/releases/latest">Download for Windows</a>
+  <a href="https://github.com/JNathan34/FilePoint-App/releases/latest">FilePoint Desktop</a> ·
+  <a href="https://github.com/JNathan34/FilePoint-Windows/releases/latest">FilePoint Lite for Explorer</a>
 </p>
+
+## Choose the right FilePoint app
+
+| Product | Purpose |
+| --- | --- |
+| **[FilePoint Desktop](https://github.com/JNathan34/FilePoint-App)** | Full app for local files and FilePoint server files. |
+| **[FilePoint Lite](https://github.com/JNathan34/FilePoint-Windows)** | Small tray app that adds server folders to Windows File Explorer. |
+| **[FilePoint Server](https://github.com/JNathan34/FilePoint-Server)** | Hosts your files and the browser interface. |
 
 ## A look inside FilePoint
 
