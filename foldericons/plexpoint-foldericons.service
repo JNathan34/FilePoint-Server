@@ -1,5 +1,5 @@
 [Unit]
-Description=PlexPoint authenticated Files proxy
+Description=FilePoint Server authenticated files proxy
 After=network-online.target docker.service
 Wants=network-online.target
 

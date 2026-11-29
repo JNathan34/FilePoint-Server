@@ -3569,7 +3569,7 @@
       brand.setAttribute("aria-hidden", "true");
       brand.innerHTML = `
         <span class="material-symbols-outlined">settings</span>
-        <span><strong>Control centre</strong><span>FilePoint</span></span>
+        <span><strong>Control centre</strong><span>FilePoint Web</span></span>
       `;
       sidebar.prepend(brand);
     }
@@ -48736,4 +48736,19 @@
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", installShareTheme, {once:true});
   else installShareTheme();
+})();
+
+/* FilePoint Web product identity; preserve router page details and app storage. */
+(() => {
+  const apply = () => {
+    const title = document.title.replace(/^"?FilePoint"?(?=\s*(?:[-—|]|$))/, "FilePoint Web");
+    if (title !== document.title) document.title = title;
+  };
+  const start = () => {
+    apply();
+    const title = document.querySelector("title");
+    if (title) new MutationObserver(apply).observe(title, {childList:true, subtree:true, characterData:true});
+  };
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start, {once:true});
+  else start();
 })();

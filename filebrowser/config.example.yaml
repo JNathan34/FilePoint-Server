@@ -120,7 +120,10 @@ integrations:
 
 
 frontend:
-  name: "FilePoint"
+  name: "FilePoint Web"
+  favicon: "/home/filebrowser/data/branding/FilePoint-Web.png"
+  loginIcon: "/home/filebrowser/data/branding/FilePoint-Web.png"
+  description: "Browser-based file management with FilePoint Server."
   disableUsedPercentage: true
 
 

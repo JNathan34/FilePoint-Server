@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/filepoint.png" width="92" height="92" alt="FilePoint logo">
+  <img src="docs/images/filepoint.png" width="92" height="92" alt="FilePoint Server logo">
 </p>
 
 <h1 align="center">FilePoint Server</h1>
@@ -17,11 +17,16 @@
 
 ## Choose the right FilePoint app
 
-| Product | Purpose |
-| --- | --- |
-| **[FilePoint Desktop](https://github.com/JNathan34/FilePoint-App)** | Full app for local files and FilePoint server files. |
-| **[FilePoint Lite](https://github.com/JNathan34/FilePoint-Windows)** | Small tray app that adds server folders to Windows File Explorer. |
-| **[FilePoint Server](https://github.com/JNathan34/FilePoint-Server)** | Hosts your files and the browser interface. |
+| Icon | Product | Purpose |
+| --- | --- | --- |
+| <img src="foldericons/assets/branding/FilePoint-Server.png" width="40" height="40" alt=""> | **[FilePoint Server](https://github.com/JNathan34/FilePoint-Server)** | Hosts and manages files on the server. |
+| <img src="foldericons/assets/branding/FilePoint-Web.png" width="40" height="40" alt=""> | **[FilePoint Web](https://github.com/JNathan34/FilePoint-Server#filepoint-web)** | Browser-based file management. |
+| <img src="foldericons/assets/branding/FilePoint-Lite.png" width="40" height="40" alt=""> | **[FilePoint Lite](https://github.com/JNathan34/FilePoint-Windows)** | Lightweight Windows File Explorer integration. |
+| <img src="foldericons/assets/branding/FilePoint-Desktop.png" width="40" height="40" alt=""> | **[FilePoint Desktop](https://github.com/JNathan34/FilePoint-App)** | Full standalone File Explorer replacement. |
+
+## FilePoint Web
+
+FilePoint Web is the browser interface hosted by FilePoint Server. Open your server URL in a browser, or install it as a web app from the browser menu. It uses the globe icon; server administration uses the server icon.
 
 ## A look inside FilePoint
 
@@ -64,12 +69,12 @@ The folder tree and custom icons make it easy to find a course unit.
   <tr>
     <td width="58%" valign="middle">
       <strong>One server for the browser and Windows</strong><br><br>
-      Install FilePoint for Windows, then sign in with your FilePoint server URL. Your accessible folders appear as a drive in File Explorer.<br><br>
-      <a href="https://github.com/JNathan34/FilePoint-Windows-Downloads/releases/latest"><strong>Get the x64 or ARM64 installer</strong></a><br>
-      <a href="https://github.com/JNathan34/FilePoint-Windows-Downloads">Browse the Windows app source</a>
+      Install FilePoint Lite, then sign in with your FilePoint server URL. Your accessible folders appear as a drive in File Explorer.<br><br>
+      <a href="https://github.com/JNathan34/FilePoint-Windows/releases/latest"><strong>Get the x64 or ARM64 installer</strong></a><br>
+      <a href="https://github.com/JNathan34/FilePoint-Windows">Browse the Windows app source</a>
     </td>
     <td width="42%" align="center">
-      <a href="docs/images/windows-sign-in.png"><img src="docs/images/windows-sign-in.png" alt="FilePoint for Windows sign-in with a server URL field and blank username and password fields" width="300"></a>
+      <a href="docs/images/windows-sign-in.png"><img src="docs/images/windows-sign-in.png" alt="FilePoint Lite sign-in with a server URL field and blank username and password fields" width="300"></a>
     </td>
   </tr>
 </table>

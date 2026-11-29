@@ -77,7 +77,7 @@ x-casaos:
   main: files
 
   title:
-    en_US: FilePoint
+    en_US: FilePoint Server
 
   tagline:
     en_US: Browse ZimaOS storage and edit documents in your browser
@@ -89,7 +89,7 @@ x-casaos:
   scheme: http
   index: /
 
-  icon: https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/filebrowser-quantum.png
+  icon: https://raw.githubusercontent.com/JNathan34/FilePoint-Server/main/foldericons/assets/branding/FilePoint-Server.png
 
   architectures:
     - amd64
