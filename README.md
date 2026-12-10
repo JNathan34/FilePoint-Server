@@ -11,8 +11,8 @@
 <p align="center">
   <a href="#configure-an-instance"><strong>Server setup</strong></a> ·
   <a href="#a-look-inside-filepoint">Screenshots</a> ·
-  <a href="https://github.com/JNathan34/FilePoint-App/releases/latest">FilePoint Desktop</a> ·
-  <a href="https://github.com/JNathan34/FilePoint-Windows/releases/latest">FilePoint Lite for Explorer</a>
+  <a href="https://github.com/JNathan34/FilePoint-Desktop/releases/latest">FilePoint Desktop</a> ·
+  <a href="https://github.com/JNathan34/FilePoint-Lite/releases/latest">FilePoint Lite for Explorer</a>
 </p>
 
 ## Choose the right FilePoint app
@@ -21,8 +21,8 @@
 | --- | --- | --- |
 | <img src="foldericons/assets/branding/FilePoint-Server.png" width="40" height="40" alt=""> | **[FilePoint Server](https://github.com/JNathan34/FilePoint-Server)** | Hosts and manages files on the server. |
 | <img src="foldericons/assets/branding/FilePoint-Web.png" width="40" height="40" alt=""> | **[FilePoint Web](https://github.com/JNathan34/FilePoint-Server#filepoint-web)** | Browser-based file management. |
-| <img src="foldericons/assets/branding/FilePoint-Lite.png" width="40" height="40" alt=""> | **[FilePoint Lite](https://github.com/JNathan34/FilePoint-Windows)** | Lightweight Windows File Explorer integration. |
-| <img src="foldericons/assets/branding/FilePoint-Desktop.png" width="40" height="40" alt=""> | **[FilePoint Desktop](https://github.com/JNathan34/FilePoint-App)** | Full standalone File Explorer replacement. |
+| <img src="foldericons/assets/branding/FilePoint-Lite.png" width="40" height="40" alt=""> | **[FilePoint Lite](https://github.com/JNathan34/FilePoint-Lite)** | Lightweight Windows File Explorer integration. |
+| <img src="foldericons/assets/branding/FilePoint-Desktop.png" width="40" height="40" alt=""> | **[FilePoint Desktop](https://github.com/JNathan34/FilePoint-Desktop)** | Full standalone File Explorer replacement. |
 
 ## FilePoint Web
 
@@ -32,52 +32,28 @@ FilePoint Web is the browser interface hosted by FilePoint Server. Open your ser
 
 ### Home
 
-See your drives, available space, connected devices, and pinned folders in one place.
+See server drives, available space, connected devices, and shared folders in one place.
 
-[![FilePoint Home showing drive capacity, connected USB devices, and pinned folders](docs/images/filepoint-home.jpg)](docs/images/filepoint-home.jpg)
+[![FilePoint Web Home showing server drives, connected devices, and shared folders](docs/images/filepoint-web-home.webp)](docs/images/filepoint-web-home.webp)
 
-### Documents › College › ICT LEVEL 3
+### Folder browsing
 
-The folder tree and custom icons make it easy to find a course unit.
+The folder tree and custom icons help you find the right folder in the sidebar and file list.
 
-[![FilePoint showing the ICT LEVEL 3 folder with custom icons for its course units](docs/images/ict-level-3.jpg)](docs/images/ict-level-3.jpg)
+[![FilePoint Web browsing course folders with custom icons in the sidebar and file list](docs/images/filepoint-web-folders.webp)](docs/images/filepoint-web-folders.webp)
 
 ### File tools
 
-<table>
-  <tr>
-    <td width="53%" valign="top">
-      <strong>Preview changes before renaming files</strong><br>
-      Add a prefix or suffix to multiple files at once.<br><br>
-      <a href="docs/images/bulk-rename.png"><img src="docs/images/bulk-rename.png" alt="FilePoint bulk rename dialog previewing a new prefix for two sample files" width="420"></a>
-    </td>
-    <td width="47%" valign="top">
-      <strong>See how each upload is doing</strong><br>
-      Track uploads by folder and see which files need attention.<br><br>
-      <a href="docs/images/grouped-uploads.png"><img src="docs/images/grouped-uploads.png" alt="FilePoint upload panel grouping sample PDF, Word, and PowerPoint uploads by folder" width="350"></a>
-    </td>
-  </tr>
-</table>
-
 - **Browse and find files.** Use the folder tree, custom folder icons, and search to navigate your storage. Recover deleted items from the Recycle Bin.
+- **Rename and upload files.** Preview bulk renames before applying them, and follow upload progress by folder.
 - **Edit documents.** Open supported files in ONLYOFFICE from the browser. Microsoft editing can be configured separately.
 - **See connected storage.** The host broker can surface mounted USB drives in FilePoint. An optional Android helper handles phones that use MTP.
 
 ## Use FilePoint in Windows Explorer
 
-<table>
-  <tr>
-    <td width="58%" valign="middle">
-      <strong>One server for the browser and Windows</strong><br><br>
-      Install FilePoint Lite, then sign in with your FilePoint server URL. Your accessible folders appear as a drive in File Explorer.<br><br>
-      <a href="https://github.com/JNathan34/FilePoint-Windows/releases/latest"><strong>Get the x64 or ARM64 installer</strong></a><br>
-      <a href="https://github.com/JNathan34/FilePoint-Windows">Browse the Windows app source</a>
-    </td>
-    <td width="42%" align="center">
-      <a href="docs/images/windows-sign-in.png"><img src="docs/images/windows-sign-in.png" alt="FilePoint Lite sign-in with a server URL field and blank username and password fields" width="300"></a>
-    </td>
-  </tr>
-</table>
+Install FilePoint Lite and sign in with your FilePoint server URL. Your accessible folders appear as a drive in File Explorer.
+
+[Get the x64 or ARM64 installer](https://github.com/JNathan34/FilePoint-Lite/releases/latest) · [Browse the Windows app source](https://github.com/JNathan34/FilePoint-Lite)
 
 ## Configure an instance
 
